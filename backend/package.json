@@ -1,0 +1,22 @@
+{
+  "name": "glow-diet-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Glow Diet REST API with SQLite, JWT auth, and health-safety rules.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node tests/api.test.js"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2"
+  }
+}

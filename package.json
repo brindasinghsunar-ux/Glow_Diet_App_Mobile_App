@@ -1,0 +1,12 @@
+{
+  "name": "glow-diet",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Root commands for the existing Glow Diet application",
+  "scripts": {
+    "start": "node scripts/start-api.js",
+    "dev": "npm --prefix backend run dev",
+    "test": "npm --prefix backend test",
+    "app": "powershell -NoProfile -ExecutionPolicy Bypass -File .\\run-frontend.ps1"
+  }
+}
